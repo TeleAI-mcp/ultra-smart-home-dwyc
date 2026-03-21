@@ -1,2 +1,3 @@
-# ultra-smart-home-dwyc
-Automated issue comment bot repository
+# Ultra Smart Home Dwyc
+
+Automated issue comment bot repository.
